@@ -5,6 +5,8 @@ slug: abyssal-forge-ludra-guide
 lang: zh-tw
 title: "AION2 深淵重鑄：盧德萊 攻略｜首領機制與打法"
 summary: "深淵重鑄：盧德萊開荒速查，整理兩隊路線、拉胡傳彈、凱圖接球及盧德萊安全格，列出國際服入場門檻、獎勵兌換與待實測機制。"
+seoTitle: "AION2 盧德萊攻略｜深淵重鑄首領機制與實戰影片"
+seoDescription: "AION2深淵重鑄盧德萊副本攻略，整理三大首領機制、團隊站位、分工與滅團應對，附最終首領實戰影片。"
 category: guide
 sourceUrl: https://aion2.plaync.com/en-us/board/update/view?articleId=6aead0e86cfe4756db5b913f
 edition: Global

@@ -5,6 +5,8 @@ slug: abyssal-forge-ludra-guide
 lang: ja
 title: "AION2 深淵の再錬：ルドラ 攻略｜ボスギミック・倒し方"
 summary: "深淵の再錬：ルドラの分担ルート、ラフの爆弾、ケトゥの落下球、ルドラの安全マスを短く解説。グローバル版の入場条件・報酬と実戦確認待ちのギミックを掲載。"
+seoTitle: "AION2 ルドラ攻略｜深淵の再錬・ギミック解説動画"
+seoDescription: "AION2「深淵の再錬：ルドラ」の攻略。ラフ、ケトゥ、永劫のルドラのギミックと役割分担を解説。最終ボスの実戦動画も掲載。"
 category: guide
 sourceUrl: https://aion2.plaync.com/en-us/board/update/view?articleId=6aead0e86cfe4756db5b913f
 edition: Global

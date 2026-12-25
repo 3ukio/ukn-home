@@ -14,6 +14,8 @@ const articles = defineCollection({
     lang: z.enum(['ja', 'en', 'zh-tw', 'ko']),
     title: z.string().min(5),
     summary: z.string().min(15),
+    seoTitle: z.string().min(5).optional(),
+    seoDescription: z.string().min(15).optional(),
     category: z.enum(['patch', 'maintenance', 'enforcement', 'event', 'guide']),
     sourceUrl: source.nullable(),
     edition: z.enum(['Global', 'Korea', 'Taiwan']),

@@ -1,8 +1,8 @@
-import {site,locales,sections,infoPages,htmlLanguages} from '../config/site';
+import {site,indexableKoreanPaths,locales,sections,infoPages,htmlLanguages} from '../config/site';
 import {publishedArticles,articlePath} from '../lib/content';
 export async function GET(){
- const all=(await publishedArticles()).filter(a=>a.data.lang!=='ko');
- const groups=[locales.map(lang=>({lang,path:`/${lang}/`})),...[...sections,...infoPages,'rewards'].map(s=>locales.map(lang=>({lang,path:`/${lang}/${s}/`})) )];
+ const all=(await publishedArticles()).filter(a=>a.data.lang!=='ko'||indexableKoreanPaths.includes(articlePath(a)));
+ const groups=[([...locales,'ko'] as const).map(lang=>({lang,path:`/${lang}/`})),...[...sections,...infoPages,'rewards'].map(s=>locales.map(lang=>({lang,path:`/${lang}/${s}/`})) )];
  const keys=[...new Set(all.map(a=>a.data.translationKey))];
  for(const key of keys)groups.push(all.filter(a=>a.data.translationKey===key).map(a=>({lang:a.data.lang,path:articlePath(a)})));
  const esc=(s:string)=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');

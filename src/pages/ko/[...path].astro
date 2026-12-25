@@ -1,0 +1,18 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import RegionFilter from '../../components/RegionFilter.astro';
+import RegionBadge from '../../components/RegionBadge.astro';
+export function getStaticPaths(){return ['guides','tools','rewards','about','contact','privacy'].map(path=>({params:{path}}));}
+const path=Astro.params.path;
+const titles={news:'업데이트',maintenance:'점검 안내',operations:'운영 소식',guides:'공략',tools:'도구',rewards:'혜택 정보',about:'사이트 소개',contact:'문의',privacy:'개인정보처리방침'};
+const title=path?titles[path]:'AION2 최신 소식';
+const filtering=!path||['news','maintenance','operations'].includes(path);
+---
+<SiteLayout lang="ko" {title} description="AION2 소식과 공략" noindex={true} alternates={[]} section={path||''}>
+<section class="container page-intro"><h1>{title}</h1>{!path&&<p>AION2 업데이트, 점검 안내와 공략을 확인하세요.</p>}</section>
+<section class="container ko-content" data-region-list>
+{filtering&&<><h2>최신 소식</h2><RegionFilter lang="ko"/><nav class="notice-tabs"><a href="/ko/">최신 소식</a><a href="/ko/news/">업데이트</a><a href="/ko/maintenance/">점검 안내</a><a href="/ko/operations/">운영 소식</a></nav></>}
+{path==='about'?<p>AION2 NOW는 플레이어가 운영하는 독립 정보 사이트입니다.</p>:path==='contact'?<p><a href="mailto:aion2now.contact@gmail.com">aion2now.contact@gmail.com</a></p>:<p>아직 등록된 콘텐츠가 없습니다.</p>}
+</section>
+</SiteLayout>
+<style>.ko-content{padding-bottom:4rem;min-height:35vh}.ko-content h2{font-size:1.3rem}</style>

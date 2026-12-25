@@ -1,0 +1,8 @@
+---
+import {regionNames} from '../config/regions';
+const {lang,enabled=true}=Astro.props;
+---
+{enabled&&<nav class="region-filter" aria-label={lang==='ko'?'지역':'Server region'}>{Object.entries(regionNames[lang]).map(([value,label],i)=><button type="button" data-region-filter={value} aria-pressed={i===0?'true':'false'}>{label}</button>)}</nav>}
+<style>.region-filter{display:flex;gap:1rem;margin:.75rem 0;border-bottom:1px solid #8b9aaa33}.region-filter button{font:inherit;font-size:14px;background:none;color:inherit;border:0;border-bottom:2px solid transparent;padding:.5rem 0;white-space:nowrap;cursor:pointer}.region-filter button[aria-pressed=true]{border-bottom-color:#8cc9e9;color:light-dark(#256080,#a8dbf4)}[hidden]{display:none!important}</style>
+<script>document.querySelectorAll('[data-region-list]').forEach(list=>{list.querySelectorAll<HTMLButtonElement>('[data-region-filter]').forEach(button=>button.addEventListener('click',()=>{list.querySelectorAll('[data-region-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));list.querySelectorAll<HTMLElement>('[data-server-region]').forEach(row=>{row.style.display=button.dataset.regionFilter==='all'||row.dataset.serverRegion===button.dataset.regionFilter?'':'none';});}));});</script>
+

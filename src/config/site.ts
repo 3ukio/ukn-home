@@ -1,7 +1,7 @@
 // Change the temporary brand here. No official logo or game artwork is used in v2.
 export const site = {
   name: 'AION2 NOW',
-  subtitles: { ja: 'ナウ', en: 'NEWS & UPDATES', 'zh-tw': '國際服更新資訊' },
+  subtitles: { ko: '소식과 공략', ja: 'ナウ', en: 'NEWS & UPDATES', 'zh-tw': '國際服更新資訊' },
   origin: 'https://aion2now.com',
   edition: 'Global',
   official: 'https://aion2.plaync.com/en-us/index?redirect=false',
@@ -12,7 +12,10 @@ export const site = {
 };
 export const locales = ['ja', 'en', 'zh-tw'] as const;
 export type Locale = typeof locales[number];
-export const languageNames = { ja: '日本語', en: 'English', 'zh-tw': '繁體中文' };
-export const htmlLanguages = { ja: 'ja', en: 'en', 'zh-tw': 'zh-TW' };
+export const languageNames = { ko: '한국어', ja: '日本語', en: 'English', 'zh-tw': '繁體中文' };
+export const htmlLanguages = { ko: 'ko', ja: 'ja', en: 'en', 'zh-tw': 'zh-TW' };
 export const sections = ['news', 'maintenance', 'operations', 'guides', 'tools'] as const;
 export const infoPages = ['about', 'contact', 'privacy'] as const;
+
+export const interfaceLocales = [...locales, 'ko'] as const;
+export type InterfaceLocale = typeof interfaceLocales[number];

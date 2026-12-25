@@ -35,7 +35,7 @@ export const ui = {
   aboutBody:'本站以日文、英文及繁體中文整理 AION2 國際服資訊。每篇提供官方來源與核實日期，不將未確認內容當作事實發布。',contactBody:"公告更正、遊戲資料補充、翻譯回饋、內容建議及商務合作，請聯絡 aion2now.contact@gmail.com。",privacyBody:'本站沒有帳號、評論或資料庫，在瀏覽器儲存主題偏好，使用 Google Analytics 4（GA4）了解網站使用情況。託管服務商可能處理存取日誌。外部連結適用各網站的隱私政策。',archive:'第一版文章',archiveBody:'此頁保留第一版網址。舊內容尚未依國際服重新核實，請前往新的攻略列表。',notFound:'找不到這個頁面',notFoundBody:'請確認網址，或選擇語言返回首頁。',types:{patch:'版本更新',maintenance:'維護公告',enforcement:'營運處理',event:'活動資訊',guide:'編輯指南'},
  },
 };
-export function t(lang: Locale) { return ui[lang]; }
+export function t(lang: Locale | 'ko') { return lang === 'ko' ? koreanUi : ui[lang]; }
 
 // Content for the existing information pages only.
 type InfoSection = { title: string; body: string; items?: string[]; email?: boolean };
@@ -144,3 +144,5 @@ export const pageSeo = {
     }
   }
 };
+
+const koreanUi = {...ui.en, newsTitle:'업데이트',newsDesc:'지역별 업데이트 소식',maintenanceTitle:'점검 안내',maintenanceDesc:'서버별 점검 일정',operationsTitle:'운영 소식',operationsDesc:'서버별 운영 안내',categories:'분류',recent:'최근 글',sources:'공식 정보',sourceHint:'',notices:'공식 공지',steam:'Steam 소식',manual:'확인 후 편집',noLive:'',scope:'AION2',quick:'바로가기',planned:'준비 중',empty:'등록된 글이 없습니다.',emptyHint:'',published:'최초 게시일',officialDate:'공식 게시일',unpublishedDate:'공식 게시 시각 미확인',verified:'확인일',edition:'서비스',region:'서버',platform:'플랫폼',source:'출처',back:'목록으로',toc:'목차',updated:'수정일',types:{patch:'업데이트',maintenance:'점검',enforcement:'운영',event:'이벤트',guide:'공략'}, tagline:'AION2 소식과 공략', nav:{news:'업데이트',maintenance:'점검 안내',operations:'운영 소식',guides:'공략',tools:'도구'}, about:'사이트 소개',contact:'문의',privacy:'개인정보처리방침',independent:'플레이어가 운영하는 독립 AION2 정보 사이트입니다.',footerNote:'각 지역의 공식 발표를 확인하세요.',menu:'메뉴',language:'언어',theme:'테마 변경',skip:'본문 바로가기',home:'홈',noTranslation:'아직 한국어 번역이 없습니다.'};

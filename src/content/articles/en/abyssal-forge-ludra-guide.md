@@ -5,6 +5,8 @@ slug: abyssal-forge-ludra-guide
 lang: en
 title: "AION 2 Abyssal Forge: Ludra Guide｜Boss Mechanics"
 summary: "Abyssal Forge: Ludra guide to the two-party route, Rahu bomb passes, Ketu orb catches and Eternal Ludra safe cells, with Global entry levels, rewards and mechanics pending live testing."
+seoTitle: "AION 2 Ludra Raid Guide – Boss Mechanics & Video"
+seoDescription: "AION 2 Abyssal Forge: Ludra guide covering Rahu, Ketu and Eternal Ludra mechanics, party assignments and positioning, with a final boss video."
 category: guide
 sourceUrl: https://aion2.plaync.com/en-us/board/update/view?articleId=6aead0e86cfe4756db5b913f
 edition: Global

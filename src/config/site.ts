@@ -1,7 +1,7 @@
 // Change the temporary brand here. No official logo or game artwork is used in v2.
 export const site = {
   name: 'AION2 NOW',
-  subtitles: { ko: '소식과 공략', ja: 'ナウ', en: 'NEWS & UPDATES', 'zh-tw': '國際服更新資訊' },
+  subtitles: { ja:'ニュース・攻略', en:'NEWS & GUIDES', 'zh-tw':'遊戲資訊與攻略', ko:'게임 소식' },
   origin: 'https://aion2now.com',
   edition: 'Global',
   official: 'https://aion2.plaync.com/en-us/index?redirect=false',
@@ -19,3 +19,6 @@ export const infoPages = ['about', 'contact', 'privacy'] as const;
 
 export const interfaceLocales = [...locales, 'ko'] as const;
 export type InterfaceLocale = typeof interfaceLocales[number];
+
+// Home and news currently repeat the same Korean article list; index home first.
+export const indexableKoreanPaths = ['/ko/','/ko/articles/kr-update-2026-12-23/','/ko/articles/tw-update-2026-12-23/'];

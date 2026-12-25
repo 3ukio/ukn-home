@@ -7,6 +7,7 @@ export function formatDate(value: string, lang: Locale) {
     const p = (type: string) => parts.find(v => v.type === type)?.value;
     return `${p('year')}年${p('month')}月${p('day')}日（${p('weekday')}）`;
   }
+  if (lang === 'ko') return new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(d);
   if (lang === 'zh-tw') return new Intl.DateTimeFormat('zh-TW',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(d);
   return new Intl.DateTimeFormat('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(d);
 }

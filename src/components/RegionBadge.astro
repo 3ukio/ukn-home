@@ -1,0 +1,6 @@
+---
+import {regionNames} from '../config/regions';
+const {lang,region='global'}=Astro.props;
+---
+<span class="region-label" data-region={region}>{regionNames[lang][region]}</span>
+<style>.region-label{display:inline-block;font-size:11px;line-height:1.5;padding:0 5px;border:1px solid #80b8d955;border-radius:3px;color:light-dark(#306381,#a9d7f1);vertical-align:middle;white-space:nowrap}.region-label[data-region=kr]{color:light-dark(#765896,#ceb6e8);border-color:#a98ac455}.region-label[data-region=tw]{color:light-dark(#28776e,#9ad7c9);border-color:#67b3a555}</style>
